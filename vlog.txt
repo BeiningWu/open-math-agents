@@ -1,0 +1,400 @@
+02:46:38 #173384 row b173384-b704984bba6a.3: batch verdict of 2026-12-01T20:54:16Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:46:38 #173386 row b173386-edf199d92daf.3: batch verdict of 2026-12-01T20:05:57Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:46:40 #173387 row b173387-f98ad02be3bc.3: batch verdict of 2026-12-01T21:03:23Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:46:40 #173388 row b173388-a76257af31da.3: batch verdict of 2026-12-01T20:55:26Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:46:41 #173389 row b173389-6c53ec77a906.3: batch verdict of 2026-12-01T20:04:42Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:46:41 #173391 row b173391-ea535f660ecc.3: batch verdict of 2026-12-01T20:54:53Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:46:42 #173392 row b173392-4f33e382f2a5.3: batch verdict of 2026-12-01T20:55:50Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:46:42 #173393 row b173393-f876e6017268.3: batch verdict of 2026-12-01T21:20:52Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:46:43 #173394 row b173394-7c028f409bbb.3: batch verdict of 2026-12-01T20:58:58Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:46:43 #173395 row b173395-d947748021f6.3: batch verdict of 2026-12-01T20:02:42Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:46:44 #173396 row b173396-cda465519e9a.3: batch verdict of 2026-12-01T20:06:12Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:46:44 #173397 row b173397-ecbc7add3a28.3: batch verdict of 2026-12-01T20:05:51Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:46:45 #173400 row b173400-5a8eac53b472.3: batch verdict of 2026-12-01T19:59:27Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:46:45 #173401 row b173401-04e558bcc1ee.3: batch verdict of 2026-12-01T20:05:07Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:46:47 #173403 row b173403-3a024cd9ced8.3: batch verdict of 2026-12-01T20:11:23Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:46:48 #173404 row b173404-c7e9e5ce7d8e.3: batch verdict of 2026-12-01T20:13:20Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:46:49 #173400 run 46732192366.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+02:46:58 #172984 run 46725795665.1: 59s  Tphases=pr=0 prquery=1 refs=13 decide=13 lintprep=22 indexed=23 lint=26 orderstart=26 orderclear=27 premerge=27 end=59exit 0 
+02:47:10 #173342 run 46730764287.1: 64s  Tphases=pr=0 prquery=1 refs=20 decide=20 lintprep=45 indexed=46 lint=48 orderstart=48 orderclear=49 premerge=49 end=64exit 0 already on main
+02:47:11 #173372 run 46732458326.1: 55s  Tphases=pr=0 prquery=1 refs=36 decide=36 lintprep=44 indexed=46 lint=50 orderstart=50 orderclear=50 premerge=50 end=55exit 0 already on main
+02:47:20 #173353 run 46731206475.1: 70s  Tphases=pr=0 prquery=1 refs=44 decide=45 lintprep=52 indexed=52 lint=56 orderstart=56 orderclear=56 premerge=56 end=69exit 0 already on main
+02:47:28 #173371 run 46731591205.1: 72s  Tphases=pr=1 prquery=2 refs=45 decide=46 lintprep=64 indexed=64 lint=67 orderstart=67 orderclear=67 premerge=67 end=71exit 0 already on main
+02:47:30 #173360 run 46731305985.1: 83s  Tphases=pr=0 prquery=1 refs=55 decide=56 lintprep=73 indexed=74 lint=79 orderstart=79 orderclear=79 premerge=79 end=83exit 0 already on main
+02:47:59 #173407 row b173407-dc0e5d7d3ba6.3: batch verdict of 2026-12-01T19:59:25Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:47:59 #173409 row b173409-062689cdc847.3: batch verdict of 2026-12-01T20:03:34Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:47:59 #173410 row b173410-cfbeee8e03d3.3: batch verdict of 2026-12-01T20:56:11Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:47:59 #173412 row b173412-68eec5e98f6c.3: batch verdict of 2026-12-01T20:54:43Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:47:59 #173413 row b173413-34b3b46a9784.3: batch verdict of 2026-12-01T19:59:01Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:48:00 #173415 row b173415-72ac7eff58ff.3: batch verdict of 2026-12-01T20:12:10Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:48:00 #173414 row b173414-81c12e477648.3: batch verdict of 2026-12-01T21:16:40Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:48:00 #173416 row b173416-fe474b1c4583.3: batch verdict of 2026-12-01T20:13:51Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:48:00 #173417 row b173417-5961f6bd7c4c.3: batch verdict of 2026-12-01T20:07:11Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:48:00 #173418 row b173418-ddabb8688b10.3: batch verdict of 2026-12-01T22:03:54Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+02:48:00 #173419 row b173419-ec42db3aed6c.3: batch verdict of 2026-12-01T20:56:05Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:48:00 #173420 row b173420-6efabeb08d59.3: batch verdict of 2026-12-01T21:03:05Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:48:02 #173422 row b173422-d68ec5584355.3: batch verdict of 2026-12-01T20:15:55Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:48:02 #173423 row b173423-c51d30c5b0ff.3: batch verdict of 2026-12-01T20:14:18Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:48:02 #173425 row b173425-0222cf86af47.3: batch verdict of 2026-12-01T20:13:22Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:48:02 #173426 row b173426-ad3e2a59075b.3: batch verdict of 2026-12-01T20:19:19Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:48:06 #173425 run 46732203430.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 0 
+02:48:07 #173431 row b173431-5f49c5e1f123.3: batch verdict of 2026-12-01T20:54:36Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:48:08 #173432 row b173432-cc481646cd20.3: batch verdict of 2026-12-01T20:56:44Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:48:26 #173435 row b173435-cdd3a1758417.3: batch verdict of 2026-12-01T20:13:00Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:48:26 #173436 row b173436-ef95e0c30131.3: batch verdict of 2026-12-01T20:19:32Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:48:28 #173438 row b173438-75aff7ebd3de.3: batch verdict of 2026-12-01T20:07:08Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:48:29 #173439 row b173439-bc2de66b24be.3: batch verdict of 2026-12-01T20:16:48Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:20 #173429 run 46732908544.1: 75s  Tphases=pr=0 prquery=0 refs=39 decide=39 lintprep=48 indexed=48 lint=54 orderstart=54 orderunknown=71 premerge=71 end=75exit 0 already on main
+02:49:39 #173310 run 46730225852.1: 277s group commit: 33 merges fetch=52.318293729s build=2.791921890s push=19.186081590s builder=group slot=35 requests=37 Tphases=pr=0 prquery=1 headref=6 refs=6 decide=6 lintprep=8 indexed=8 lint=8 orderstart=8 orderunknown=13 premerge=13 merged=277 end=277exit 0 merged by git
+02:49:39 #173343 run 46732001246.1: 210s  Tphases=pr=0 prquery=1 headref=17 refs=17 decide=17 lintprep=43 indexed=43 lint=44 orderstart=44 orderunknown=54 premerge=54 merged=210 end=210exit 0 merged by git
+02:49:40 #173296 run 46730170417.1: 317s  Tphases=pr=0 prquery=1 refs=52 decide=53 lintprep=55 indexed=56 lint=56 orderstart=56 orderclear=56 premerge=56 merged=317 end=317exit 0 merged by git
+02:49:40 #173304 run 46730641757.1: 307s  Tphases=pr=0 prquery=0 headref=20 refs=20 decide=20 lintprep=24 indexed=24 lint=25 orderstart=25 orderunknown=42 premerge=42 merged=306 end=307exit 0 merged by git
+02:49:40 #173311 run 46730651725.1: 279s  Tphases=pr=0 prquery=1 headref=6 refs=6 decide=6 lintprep=9 indexed=9 lint=12 orderstart=12 orderunknown=14 premerge=14 merged=278 end=279exit 0 merged by git
+02:49:40 #173382 run 46731741200.1: 190s  Tphases=pr=0 prquery=0 headref=33 refs=33 decide=34 lintprep=37 indexed=38 lint=38 orderstart=38 orderunknown=54 premerge=54 merged=189 end=190exit 0 merged by git
+02:49:40 #173381 run 46738794910.1: 191s  Tphases=pr=0 prquery=0 refs=54 decide=55 lintprep=59 indexed=60 lint=60 orderstart=60 orderclear=60 premerge=60 merged=190 end=191exit 0 merged by git
+02:49:40 #173375 run 46731622778.1: 200s  Tphases=pr=0 prquery=1 headref=36 refs=36 decide=36 lintprep=44 indexed=44 lint=44 orderstart=44 orderclear=44 premerge=44 merged=200 end=200exit 0 merged by git
+02:49:41 #173361 run 46731741879.1: 214s  Tphases=pr=0 prquery=1 headref=16 refs=16 decide=17 lintprep=41 indexed=42 lint=44 orderstart=44 orderunknown=56 premerge=56 merged=212 end=214exit 0 merged by git
+02:49:42 #173317 run 46730582316.1: 259s  Tphases=pr=0 prquery=0 headref=7 refs=7 decide=7 lintprep=9 indexed=9 lint=9 orderstart=9 orderclear=9 premerge=9 merged=257 end=259exit 0 merged by git
+02:49:42 #173313 run 46730426072.1: 280s  Tphases=pr=0 prquery=1 headref=7 refs=7 decide=7 lintprep=9 indexed=9 lint=9 orderstart=9 orderunknown=13 premerge=13 merged=278 end=279exit 0 merged by git
+02:49:42 #173344 run 46731156792.1: 213s  Tphases=pr=1 prquery=2 headref=14 refs=14 decide=15 lintprep=40 indexed=41 lint=44 orderstart=44 orderunknown=54 premerge=54 merged=211 end=213exit 0 merged by git
+02:49:43 #173351 run 46732020151.1: 216s  Tphases=pr=0 prquery=0 headref=17 refs=17 decide=17 lintprep=42 indexed=43 lint=43 orderstart=43 orderclear=44 premerge=44 merged=215 end=216exit 0 merged by git
+02:49:43 #173329 run 46731163469.1: 217s  Tphases=pr=0 prquery=1 headref=18 refs=18 decide=19 lintprep=54 indexed=55 lint=57 orderstart=57 orderclear=57 premerge=57 merged=214 end=217exit 0 merged by git
+02:49:43 #173328 run 46730730801.1: 220s  Tphases=pr=0 prquery=1 headref=14 refs=14 decide=15 lintprep=59 indexed=60 lint=62 orderstart=62 orderclear=62 premerge=62 merged=218 end=220exit 0 merged by git
+02:49:43 #173362 run 46732274344.1: 216s  Tphases=pr=0 prquery=1 headref=17 refs=17 decide=19 lintprep=54 indexed=55 lint=64 orderstart=64 orderclear=64 premerge=64 merged=214 end=216exit 0 merged by git
+02:49:43 #173386 run 46731922028.1: 182s  Tphases=pr=0 prquery=0 headref=29 refs=29 decide=29 lintprep=52 indexed=53 lint=54 orderstart=54 orderclear=54 premerge=54 merged=179 end=182exit 0 merged by git
+02:49:43 #173359 run 46731695497.1: 212s  Tphases=pr=1 prquery=2 headref=18 refs=18 decide=18 lintprep=29 indexed=30 lint=32 orderstart=32 orderunknown=52 premerge=52 merged=211 end=212exit 0 merged by git
+02:49:43 #173305 run 46729943193.1: 305s  Tphases=pr=0 prquery=1 headref=24 refs=24 decide=24 lintprep=43 indexed=43 lint=47 orderstart=47 orderclear=47 premerge=47 merged=302 end=305exit 0 merged by git
+02:49:43 #173299 run 46730199986.1: 318s  Tphases=pr=0 prquery=1 headref=8 refs=8 decide=8 lintprep=17 indexed=18 lint=25 orderstart=25 orderunknown=50 premerge=50 merged=315 end=318exit 0 merged by git
+02:49:43 #173335 run 46731381796.1: 216s  Tphases=pr=0 prquery=0 headref=14 refs=14 decide=16 lintprep=47 indexed=47 lint=53 orderstart=53 orderclear=53 premerge=53 merged=214 end=216exit 0 merged by git
+02:49:43 #173333 run 46730895238.1: 219s  Tphases=pr=0 prquery=0 headref=13 refs=13 decide=14 lintprep=58 indexed=59 lint=61 orderstart=61 orderclear=61 premerge=61 merged=217 end=219exit 0 merged by git
+02:49:43 #173350 run 46731920868.1: 213s  Tphases=pr=1 prquery=2 headref=16 refs=16 decide=16 lintprep=51 indexed=53 lint=53 orderstart=53 orderclear=53 premerge=53 merged=211 end=213exit 0 merged by git
+02:49:44 #173306 run 46730188445.1: 281s  Tphases=pr=0 prquery=1 headref=6 refs=6 decide=6 lintprep=8 indexed=9 lint=12 orderstart=12 orderunknown=13 premerge=13 merged=279 end=281exit 0 merged by git
+02:49:44 #173298 run 46730531290.1: 319s  Tphases=pr=0 prquery=0 headref=23 refs=23 decide=23 lintprep=25 indexed=26 lint=27 orderstart=27 orderunknown=51 premerge=51 merged=317 end=319exit 0 merged by git
+02:49:44 #173404 run 46733500493.1: 172s  Tphases=pr=0 prquery=1 headref=26 refs=26 decide=26 lintprep=46 indexed=46 lint=49 orderstart=49 orderclear=49 premerge=49 merged=170 end=172exit 0 merged by git
+02:49:44 #173364 run 46731805799.1: 217s  Tphases=pr=0 prquery=1 headref=16 refs=16 decide=17 lintprep=54 indexed=55 lint=59 orderstart=59 orderclear=59 premerge=59 merged=215 end=216exit 0 merged by git
+02:49:44 #173373 run b173373-906459d2e2ef.3: 207s  Tphases=pr=0 prquery=1 refs=45 decide=45 lintprep=50 indexed=51 lint=52 orderstart=52 orderclear=52 premerge=52 merged=203 end=206exit 0 merged by git
+02:49:44 #173347 run 46731269956.1: 214s  Tphases=pr=0 prquery=1 headref=16 refs=16 decide=16 lintprep=41 indexed=42 lint=42 orderstart=42 orderunknown=53 premerge=53 merged=211 end=214exit 0 merged by git
+02:49:44 #173405 run 46733543147.1: 172s  Tphases=pr=0 prquery=1 headref=33 refs=33 decide=33 lintprep=50 indexed=50 lint=50 orderstart=50 orderclear=50 premerge=50 merged=171 end=172exit 0 merged by git
+02:49:44 #173349 run 46730891432.1: 218s  Tphases=pr=0 prquery=1 headref=18 refs=18 decide=19 lintprep=54 indexed=56 lint=60 orderstart=60 orderclear=60 premerge=60 merged=216 end=218exit 0 merged by git
+02:49:45 #173346 run 46731467097.1: 219s  Tphases=pr=0 prquery=1 headref=17 refs=17 decide=17 lintprep=34 indexed=35 lint=35 orderstart=35 orderclear=35 premerge=35 merged=216 end=219exit 0 merged by git
+02:49:46 #173354 run 46732496168.1: 215s  Tphases=pr=0 prquery=1 headref=14 refs=14 decide=15 lintprep=51 indexed=51 lint=54 orderstart=54 orderclear=55 premerge=55 merged=211 end=215exit 0 merged by git
+02:49:46 #173442 row b173442-e4d0a33282fe.3: batch verdict of 2026-12-01T20:15:36Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:46 #173445 row b173445-8e66f32bb7b0.3: batch verdict of 2026-12-01T20:07:29Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:46 #173446 row b173446-8331610190b7.3: batch verdict of 2026-12-01T20:54:41Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:49:46 #173447 row b173447-11622c1b4968.3: batch verdict of 2026-12-01T21:10:16Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:49:47 #173448 row b173448-4695fe5b7185.3: batch verdict of 2026-12-01T21:00:03Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:49:47 #173449 row b173449-ab5826bb52b7.3: batch verdict of 2026-12-01T20:14:55Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:47 #173451 row b173451-c1244e259f36.3: batch verdict of 2026-12-01T20:17:43Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:47 #173452 row b173452-c73d93cc0138.3: batch verdict of 2026-12-01T20:21:32Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:48 #173456 row b173456-1fbf31eb2e24.3: batch verdict of 2026-12-01T20:03:51Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:48 #173457 row b173457-d0468fde6aab.3: batch verdict of 2026-12-01T20:13:00Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:48 #173460 row b173460-72c62edf974c.3: batch verdict of 2026-12-01T20:55:37Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:49:49 #173463 row b173463-9d0b2335a928.3: batch verdict of 2026-12-01T20:12:20Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:49 #173466 row b173466-2201e1f94bab.3: batch verdict of 2026-12-01T20:55:23Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:49:49 #173331 run 46730566872.1: 224s  Tphases=pr=0 prquery=0 refs=16 decide=17 lintprep=36 indexed=37 lint=39 orderstart=39 orderclear=39 premerge=39 end=224exit 0 already on main
+02:49:49 #173467 row b173467-fa0454504e1c.3: batch verdict of 2026-12-01T20:19:04Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:49 #173468 row b173468-1d014e9f04e3.3: batch verdict of 2026-12-01T20:17:58Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:51 #173175 run 46728708670.1: 420s  Tphases=pr=0 prquery=0 refs=30 decide=31 lintprep=39 indexed=41 lint=45 orderstart=45 ordersame=193 premerge=194 end=420exit 0 already on main
+02:49:52 #173472 row b173472-9083be7f0e44.3: batch verdict of 2026-12-01T20:54:24Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:49:52 #173476 row b173476-5f16d3b2d7b7.3: batch verdict of 2026-12-01T20:55:08Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:49:53 #173319 run 46730566699.1: 266s  Tphases=pr=0 prquery=0 refs=43 decide=44 lintprep=52 indexed=53 lint=53 orderstart=53 orderclear=54 premerge=54 end=266exit 0 already on main
+02:49:53 #173477 row b173477-e4bfb8214215.3: batch verdict of 2026-12-01T20:09:26Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:53 #173478 row b173478-0611b03ebb71.3: batch verdict of 2026-12-01T20:14:27Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:53 #173479 row b173479-ef56deeaa0d5.3: batch verdict of 2026-12-01T20:19:38Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:53 #173481 row b173481-4e7784719b25.3: batch verdict of 2026-12-01T20:14:20Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:56 #173486 row b173486-7103247dc4da.3: batch verdict of 2026-12-01T20:14:20Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:56 #173473 run 46734527112.1: 3s  Tphases=pr=0 prfallback=1 end=3exit 0 
+02:49:56 #173487 row b173487-09b416185eef.3: batch verdict of 2026-12-01T20:17:29Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:57 #173488 row b173488-c34a2cd1085e.3: batch verdict of 2026-12-01T20:14:22Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:57 #173490 row b173490-a1040e0a58ae.3: batch verdict of 2026-12-01T20:10:43Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:57 #173491 row b173491-8c0b8be79705.3: batch verdict of 2026-12-01T20:19:41Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:57 #173492 row b173492-8edfdf914de8.3: batch verdict of 2026-12-01T20:08:15Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:49:59 #173485 run 46734061103.1: 3s  Tphases=pr=0 prfallback=1 end=3exit 0 
+02:50:01 #173501 row b173501-1462dc53af92.3: batch verdict of 2026-12-01T23:15:54Z (run 46765412889) cannot be reloaded on this runner, left to the census for a new check
+02:50:03 #173465 run 46733152776.1: 13s  Tphases=pr=0 prfallback=1 end=13exit 0 
+02:50:04 #173454 run 46733555235.1: 16s  Tphases=pr=1 prfallback=2 end=16exit 0 
+02:50:05 #173491 run 46734004586.1: 3s  Tphases=pr=0 prfallback=1 end=3exit 0 
+02:50:06 #173492 run 46734072218.1: 3s  Tphases=pr=0 prfallback=0 end=3exit 0 
+02:50:07 #173469 run 46734434379.1: 15s  Tphases=pr=0 prfallback=1 end=15exit 0 
+02:50:09 #173501 row b173501-20ce7db5b70d.3: batch verdict of 2026-12-02T05:06:32Z (run 46812959272) cannot be reloaded on this runner, left to the census for a new check
+02:50:09 #173501 row b173501-7900829a9ba0.3: batch verdict of 2026-12-02T04:32:13Z (run 46804986825) cannot be reloaded on this runner, left to the census for a new check
+02:50:09 #173501 row b173501-b7b417de7d3e.3: batch verdict of 2026-12-01T20:58:08Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:50:10 #173258 run 46729603379.1: 374s  Tphases=pr=0 prquery=0 refs=57 decide=57 lintprep=79 indexed=79 lint=82 orderstart=82 ordersame=127 premerge=127 end=374exit 0 already on main
+02:50:10 #173501 row b173501-fe9e70bb1824.3: batch verdict of 2026-12-01T22:38:31Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+02:50:10 #173502 row b173502-5e263298f9e2.3: batch verdict of 2026-12-02T11:51:13Z (run 46871140953) cannot be reloaded on this runner, left to the census for a new check
+02:50:10 #173503 row b173503-529a050abc4f.3: batch verdict of 2026-12-01T20:12:59Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:50:11 #173504 row b173504-24f764ac7216.3: batch verdict of 2026-12-01T21:02:17Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:50:11 #173505 row b173505-0e3f2d11aac8.3: batch verdict of 2026-12-01T20:19:39Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:50:11 #173506 row b173506-4b216fab66c0.3: batch verdict of 2026-12-01T20:54:31Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:50:12 #173508 row b173508-9a2c760b63fd.3: batch verdict of 2026-12-01T20:19:15Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:50:12 #173509 row b173509-1368c513ea1f.3: batch verdict of 2026-12-01T20:09:44Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:50:13 #173510 row b173510-97d112f193b1.3: batch verdict of 2026-12-01T20:18:05Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:50:13 #173511 row b173511-cadfc5a12261.3: batch verdict of 2026-12-01T20:55:33Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:50:13 #173512 row b173512-5401a9a7cbe5.3: batch verdict of 2026-12-01T21:16:41Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:50:15 #173515 row b173515-a4f25a0cbabb.3: batch verdict of 2026-12-02T01:39:40Z (run 46787419733) cannot be reloaded on this runner, left to the census for a new check
+02:50:15 #173517 row b173517-f163bc93967b.3: batch verdict of 2026-12-01T20:19:15Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:50:16 #173518 row b173518-793eae637781.3: batch verdict of 2026-12-01T20:56:23Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:50:16 #173519 row b173519-3e75115b2d2d.3: batch verdict of 2026-12-01T20:54:27Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:50:17 #173520 row b173520-b768f1ef9618.3: batch verdict of 2026-12-01T20:18:37Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:50:20 #173520 run 46734636745.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 0 
+02:50:25 #173522 run 46734904911.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+02:50:26 #173523 row b173523-452268432cdf.3: batch verdict of 2026-12-01T20:20:07Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:50:28 #173524 row b173524-396ffc0c44f1.3: batch verdict of 2026-12-01T20:55:37Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:50:28 #173441 run 46733041852.1: 67s  Tphases=pr=0 prquery=1 refs=46 decide=46 lintprep=56 indexed=57 lint=58 orderstart=58 orderclear=58 premerge=58 end=67exit 0 already on main
+02:50:45 #173440 run 46733571715.1: 135s  Tphases=pr=0 prquery=0 refs=82 decide=83 lintprep=114 indexed=115 lint=124 orderstart=124 orderclear=124 premerge=124 end=134exit 0 already on main
+02:50:45 #173444 run 46733301858.1: 58s  Tphases=pr=0 prquery=1 refs=57 end=58exit 0 
+02:50:45 #173444 run 46733301858.1: held: statement oeis-a382121 is flagged, no verdict yet
+02:50:52 #173470 run 46733715482.1: 61s  Tphases=pr=0 prquery=1 refs=43 decide=44 lintprep=50 indexed=51 lint=54 orderstart=54 orderclear=54 premerge=54 end=61exit 0 already on main
+02:50:52 #173461 run 46733112473.1: 63s  Tphases=pr=0 prquery=1 refs=46 decide=46 lintprep=53 indexed=54 lint=55 orderstart=55 orderclear=55 premerge=55 end=62exit 0 already on main
+02:50:59 #173525 row b173525-ffdc3b54c809.3: batch verdict of 2026-12-01T20:57:43Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:50:59 #173496 run 46734032394.1: 57s  Tphases=pr=0 prquery=1 refs=56 decide=56 lint=56 end=57exit 0 
+02:50:59 #173526 row b173526-41921e539713.3: batch verdict of 2026-12-01T20:33:57Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:50:59 #173527 row b173527-5a2b4b585269.3: batch verdict of 2026-12-01T20:54:29Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:50:59 #173529 row b173529-d597e4a48bb5.3: batch verdict of 2026-12-01T20:18:34Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:50:59 #173530 row b173530-7514fd410bba.3: batch verdict of 2026-12-01T20:14:20Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:50:59 #173531 row b173531-1fd3d1a9e52e.3: batch verdict of 2026-12-02T00:35:46Z (run 46778283748) cannot be reloaded on this runner, left to the census for a new check
+02:50:59 #173531 row b173531-4f77faadd81e.3: batch verdict of 2026-12-01T20:54:45Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:50:59 #173531 row b173531-70b696f35742.3: batch verdict of 2026-12-01T22:06:41Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+02:51:01 #173534 row b173534-e382672e538e.3: batch verdict of 2026-12-01T20:17:50Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:51:01 #173536 row b173536-4246f5b5a677.3: batch verdict of 2026-12-01T20:54:04Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:51:01 #173537 row b173537-710bf06c71b7.3: batch verdict of 2026-12-01T20:55:11Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:51:02 #173538 row b173538-9efcf592df21.3: batch verdict of 2026-12-01T20:56:37Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:51:02 #173539 row b173539-f1fb002fb877.3: batch verdict of 2026-12-01T20:57:06Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:51:03 #173540 row b173540-a2a9ec1b9c6b.3: batch verdict of 2026-12-01T20:16:36Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:51:03 #173541 row b173541-acf1856c4c10.3: batch verdict of 2026-12-01T20:18:28Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:51:03 #173542 row b173542-cf7285aa7c8b.3: batch verdict of 2026-12-01T21:03:36Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:51:03 #173543 row b173543-e7faab5c4b43.3: batch verdict of 2026-12-01T20:17:50Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:51:04 #173530 run 46734874451.1: 2s  Tphases=pr=0 prfallback=1 end=1exit 0 
+02:51:04 #173545 row b173545-aa4e4abb4c75.3: batch verdict of 2026-12-01T20:56:38Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:51:06 #173535 run 46735021892.1: 3s  Tphases=pr=0 prfallback=0 end=3exit 0 
+02:51:06 #173547 row b173547-00dd988a5efb.3: batch verdict of 2026-12-01T20:59:56Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:51:06 #173548 row b173548-69751723aad9.3: batch verdict of 2026-12-01T20:55:06Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:51:07 #173549 row b173549-93d0fa769a4d.3: batch verdict of 2026-12-02T07:18:57Z (run 46829342003) cannot be reloaded on this runner, left to the census for a new check
+02:51:07 #173550 row b173550-100b425ef7a9.3: batch verdict of 2026-12-01T21:00:28Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:51:07 #173462 run 46733741750.1: 77s  Tphases=pr=0 prquery=1 refs=42 decide=43 lintprep=49 indexed=50 lint=54 orderstart=54 orderunknown=55 premerge=55 end=77exit 0 already on main
+02:51:09 #173541 run 46735089490.1: 4s  Tphases=pr=0 prfallback=1 end=4exit 0 
+02:51:10 queue: 56 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+02:51:08 #120866 run b120866-64062433239e-r1796435851.3: held (tools/merger_hold.txt), review slot left available
+02:51:11 #173552 row b173552-e39106410f38.3: batch verdict of 2026-12-01T20:54:01Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:51:11 #173553 row b173553-99025049a1c1.3: batch verdict of 2026-12-01T20:54:46Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:51:11 #173555 row b173555-d6d5b8c9e4dd.3: batch verdict of 2026-12-01T20:16:18Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:51:11 #173556 row b173556-33a2c3c4f07c.3: batch verdict of 2026-12-01T20:54:08Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:51:11 #173442 run 46733536177.1: 78s  Tphases=pr=0 prquery=1 refs=77 decide=77 lint=77 end=78exit 0 
+02:51:12 #173557 row b173557-0b4de0e35592.3: batch verdict of 2026-12-01T20:18:42Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:51:12 #173558 row b173558-2ff8255bdff2.3: batch verdict of 2026-12-01T20:54:31Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:51:12 #173559 row b173559-c7375675b379.3: batch verdict of 2026-12-01T20:55:25Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:51:12 #173560 row b173560-fba5d1b1954f.3: batch verdict of 2026-12-01T20:54:50Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:51:19 #173480 run 46734617516.1: 84s  Tphases=pr=0 prquery=1 refs=41 decide=41 lintprep=46 indexed=47 lint=50 orderstart=50 orderunknown=75 premerge=75 end=84exit 0 already on main
+02:51:35 #173510 run 46734370011.1: 80s  Tphases=pr=0 prquery=1 refs=30 decide=31 lintprep=33 indexed=33 lint=37 orderstart=37 orderunknown=55 premerge=55 end=80exit 0 already on main
+02:51:36 #173481 run 46733816315.1: 97s  Tphases=pr=0 prquery=1 refs=43 decide=43 lintprep=47 indexed=47 lint=50 orderstart=50 orderunknown=71 premerge=71 end=97exit 0 already on main
+02:51:44 #173561 row b173561-118a620f77fe.3: batch verdict of 2026-12-01T20:18:36Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:51:44 #173562 row b173562-86bb80c2a8b1.3: batch verdict of 2026-12-01T21:11:48Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:51:46 #173571 row b173571-ce55ba5bce3d.3: batch verdict of 2026-12-01T20:19:44Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:51:48 #173557 run 46735384555.1: 3s  Tphases=pr=0 prfallback=0 end=3exit 0 
+02:51:51 #173572 run 46735577526.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 0 
+02:51:52 #173573 row b173573-187f0359cb8a.3: batch verdict of 2026-12-01T20:17:49Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:52:05 #173555 run 46735497629.1: 52s  Tphases=pr=0 prquery=0 refs=27 decide=27 lintprep=29 indexed=30 lint=35 orderstart=35 orderunknown=48 premerge=48 end=52exit 0 already on main
+02:52:07 #173576 row b173576-5da1eff17059.3: batch verdict of 2026-12-01T20:54:44Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:52:08 #173577 row b173577-4a5aea11c74e.3: batch verdict of 2026-12-01T20:56:09Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:52:09 #173578 row b173578-d46969ec0977.3: batch verdict of 2026-12-01T20:17:32Z (run 46726963204) cannot be reloaded on this runner, left to the census for a new check
+02:52:11 #173579 row b173579-7d6ec788c06c.3: batch verdict of 2026-12-01T20:55:34Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:52:12 #173580 row b173580-81d91bdad3b0.3: batch verdict of 2026-12-01T20:55:25Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:52:13 #173581 row b173581-c075fb54f70f.3: batch verdict of 2026-12-01T21:25:11Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:52:14 #173583 row b173583-ce05c1d7f547.3: batch verdict of 2026-12-01T20:54:38Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:52:18 #173575 run 46735886114.1: 12s  Tphases=pr=0 prfallback=0 end=12exit 0 
+02:52:19 #173584 run 46737234607.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 0 
+02:52:19 #173585 row b173585-c4565fef939a.3: batch verdict of 2026-12-01T20:54:24Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:52:19 #173586 row b173586-12ce1c0472e7.3: batch verdict of 2026-12-01T20:56:22Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:52:20 #173588 row b173588-7b347779fcf6.3: batch verdict of 2026-12-01T20:54:22Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:39 #173571 run 46735748594.1: 111s  Tphases=pr=0 prquery=0 refs=88 decide=88 lintprep=108 indexed=109 lint=109 orderstart=109 orderclear=109 premerge=109 end=111exit 0 already on main
+02:53:43 #173592 row b173592-ca450609146e.3: batch verdict of 2026-12-01T20:54:18Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:46 #173593 run 46737570863.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 0 
+02:53:49 #173428 run 46732593353.1: 345s group commit: 31 merges fetch=59.569743847s build=3.953637526s push=24.160821247s builder=group slot=24 requests=35 Tphases=pr=0 prquery=1 refs=40 decide=40 lintprep=49 indexed=49 lint=52 orderstart=52 orderunknown=72 premerge=72 merged=343 end=345exit 0 merged by git
+02:53:50 #173468 run 46733648355.1: 233s  Tphases=pr=0 prquery=1 refs=38 decide=38 lintprep=43 indexed=44 lint=44 orderstart=44 orderunknown=74 premerge=74 merged=233 end=233exit 0 merged by git
+02:53:50 #173544 run 46735136443.1: 166s  Tphases=pr=0 prquery=1 refs=57 decide=57 lintprep=59 indexed=60 lint=60 orderstart=60 orderclear=60 premerge=60 merged=165 end=166exit 0 merged by git
+02:53:50 #173595 row b173595-38e8b1f9ce37.3: batch verdict of 2026-12-01T20:55:24Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:50 #173540 run 46735170453.1: 165s  Tphases=pr=0 prquery=1 refs=39 decide=39 lintprep=63 indexed=63 lint=66 orderstart=66 orderclear=66 premerge=66 merged=162 end=165exit 0 merged by git
+02:53:50 #173421 run 46732975474.1: 347s  Tphases=pr=0 prquery=0 headref=53 refs=53 decide=53 lintprep=56 indexed=56 lint=56 orderstart=56 orderclear=56 premerge=56 merged=347 end=347exit 0 merged by git
+02:53:51 #173487 run 46734173953.1: 230s  Tphases=pr=1 prquery=1 refs=37 decide=38 lintprep=45 indexed=45 lint=45 orderstart=45 orderunknown=69 premerge=69 merged=229 end=230exit 0 merged by git
+02:53:51 #173597 row b173597-4fe0265af86a.3: batch verdict of 2026-12-01T20:54:43Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:51 #173598 row b173598-c08bc1a49068.3: batch verdict of 2026-12-01T20:54:33Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:51 #173599 row b173599-d1fb58959305.3: batch verdict of 2026-12-01T20:54:23Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:51 #173409 run 46733308128.1: 350s  Tphases=pr=0 prquery=1 headref=32 refs=32 decide=32 lintprep=67 indexed=67 lint=67 orderstart=67 orderclear=67 premerge=67 merged=347 end=350exit 0 merged by git
+02:53:52 #173483 run 46733756732.1: 237s  Tphases=pr=0 prquery=1 headref=30 refs=30 decide=30 lintprep=34 indexed=35 lint=40 orderstart=40 orderunknown=75 premerge=75 merged=235 end=236exit 0 merged by git
+02:53:52 #173503 run 46734222628.1: 219s  Tphases=pr=0 prquery=1 headref=23 refs=23 decide=24 lintprep=31 indexed=32 lint=36 orderstart=36 orderunknown=57 premerge=57 merged=217 end=219exit 0 merged by git
+02:53:52 #173415 run 46732357555.1: 349s  Tphases=pr=0 prquery=1 refs=54 decide=54 lintprep=57 indexed=57 lint=59 orderstart=59 orderclear=59 premerge=59 merged=345 end=349exit 0 merged by git
+02:53:52 #173474 run 46734180211.1: 239s  Tphases=pr=0 prquery=1 headref=17 refs=17 decide=17 lintprep=21 indexed=21 lint=23 orderstart=23 orderunknown=76 premerge=76 merged=236 end=238exit 0 merged by git
+02:53:52 #173494 run 46734151690.1: 231s  Tphases=pr=0 prquery=1 refs=42 decide=43 lintprep=64 indexed=65 lint=66 orderstart=66 orderunknown=69 premerge=69 merged=229 end=231exit 0 merged by git
+02:53:52 #173467 run 46734433924.1: 237s  Tphases=pr=0 prquery=1 headref=39 refs=39 decide=40 lintprep=45 indexed=46 lint=50 orderstart=50 orderunknown=75 premerge=75 merged=235 end=237exit 0 merged by git
+02:53:52 #173521 run 46734580023.1: 214s  Tphases=pr=0 prquery=0 headref=26 refs=26 decide=27 lintprep=36 indexed=36 lint=36 orderstart=36 orderunknown=52 premerge=52 merged=213 end=214exit 0 merged by git
+02:53:52 #173495 run 46734568316.1: 230s  Tphases=pr=0 prquery=1 refs=44 decide=44 lintprep=47 indexed=47 lint=48 orderstart=48 orderunknown=68 premerge=68 merged=227 end=230exit 0 merged by git
+02:53:52 #173497 run 46734034528.1: 230s  Tphases=pr=0 prquery=1 headref=25 refs=25 decide=25 lintprep=30 indexed=32 lint=37 orderstart=37 orderunknown=68 premerge=68 merged=228 end=230exit 0 merged by git
+02:53:53 #173433 run 46732667297.1: 342s  Tphases=pr=0 prquery=0 refs=65 decide=65 lintprep=87 indexed=87 lint=94 orderstart=94 orderclear=95 premerge=95 merged=340 end=342exit 0 merged by git
+02:53:53 #173514 run 46734089959.1: 217s  Tphases=pr=0 prquery=0 headref=27 refs=27 decide=27 lintprep=31 indexed=32 lint=32 orderstart=32 orderunknown=55 premerge=55 merged=217 end=217exit 0 merged by git
+02:53:53 #173551 run 46735394114.1: 164s  Tphases=pr=0 prquery=0 refs=34 decide=34 lintprep=39 indexed=39 lint=39 orderstart=39 orderunknown=53 premerge=53 merged=164 end=164exit 0 merged by git
+02:53:53 #173602 row b173602-cd7667436e83.3: batch verdict of 2026-12-01T20:55:33Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:53 #173513 run 46734843011.1: 218s  Tphases=pr=0 prquery=0 headref=28 refs=28 decide=28 lintprep=47 indexed=49 lint=52 orderstart=52 orderunknown=55 premerge=55 merged=215 end=218exit 0 merged by git
+02:53:53 #173533 run 46735377564.1: 171s  Tphases=pr=0 prquery=0 headref=24 refs=24 decide=24 lintprep=40 indexed=40 lint=47 orderstart=47 orderunknown=52 premerge=52 merged=167 end=171exit 0 merged by git
+02:53:53 #173603 row b173603-6473bac2c6f4.3: batch verdict of 2026-12-01T20:54:13Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:54 #173450 run 46734225198.1: 245s  Tphases=pr=0 prquery=1 headref=12 refs=12 decide=13 lintprep=38 indexed=38 lint=44 orderstart=44 orderunknown=57 premerge=57 merged=241 end=245exit 0 merged by git
+02:53:54 #173457 run 46733309586.1: 238s  Tphases=pr=0 prquery=0 headref=32 refs=32 decide=32 lintprep=36 indexed=37 lint=38 orderstart=38 orderunknown=75 premerge=75 merged=236 end=238exit 0 merged by git
+02:53:54 #173475 run 46733665571.1: 239s  Tphases=pr=0 prquery=1 headref=11 refs=11 decide=11 lintprep=35 indexed=36 lint=37 orderstart=37 orderunknown=76 premerge=76 merged=237 end=239exit 0 merged by git
+02:53:54 #173455 run 46734071386.1: 245s  Tphases=pr=1 prquery=1 headref=14 refs=14 decide=14 lintprep=25 indexed=26 lint=26 orderstart=26 orderunknown=57 premerge=57 merged=241 end=245exit 0 merged by git
+02:53:54 #173546 run 46735968879.1: 168s  Tphases=pr=0 prquery=1 headref=42 refs=42 decide=43 lintprep=66 indexed=67 lint=69 orderstart=69 orderclear=69 premerge=69 merged=164 end=168exit 0 merged by git
+02:53:54 #173459 run 46733757939.1: 244s  Tphases=pr=0 prquery=1 headref=12 refs=12 decide=13 lintprep=16 indexed=17 lint=20 orderstart=20 orderunknown=56 premerge=56 merged=240 end=244exit 0 merged by git
+02:53:54 #173604 row b173604-a744263adc31.3: batch verdict of 2026-12-01T20:56:07Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:54 #173471 run 46734324562.1: 240s  Tphases=pr=0 prquery=1 headref=12 refs=12 decide=12 lintprep=37 indexed=38 lint=39 orderstart=39 orderunknown=77 premerge=77 merged=238 end=240exit 0 merged by git
+02:53:54 #173532 run 46735213835.1: 171s  Tphases=pr=0 prquery=0 headref=32 refs=32 decide=32 lintprep=63 indexed=63 lint=63 orderstart=63 orderclear=63 premerge=63 merged=168 end=171exit 0 merged by git
+02:53:54 #173453 run 46733127798.1: 245s  Tphases=pr=0 prquery=1 headref=14 refs=14 decide=15 lintprep=19 indexed=20 lint=22 orderstart=23 orderunknown=57 premerge=57 merged=241 end=245exit 0 merged by git
+02:53:54 #173437 run 46732921545.1: 326s  Tphases=pr=0 prquery=0 refs=80 decide=81 lintprep=117 indexed=119 lint=121 orderstart=121 orderclear=122 premerge=122 merged=323 end=326exit 0 merged by git
+02:53:54 #173606 row b173606-b235ebdb5f7c.3: batch verdict of 2026-12-01T20:54:31Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:55 #173596 run 46737185537.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+02:53:56 #173615 row b173615-3f5962032fc9.3: batch verdict of 2026-12-01T20:56:50Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:56 #173618 row b173618-34886ae359ba.3: batch verdict of 2026-12-01T20:56:40Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:56 #173623 row b173623-d8b2e9268cb8.3: batch verdict of 2026-12-01T20:55:56Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:56 #173624 row b173624-41cfecd7fd38.3: batch verdict of 2026-12-01T20:54:49Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:56 #173629 row b173629-373a728255c0.3: batch verdict of 2026-12-01T20:54:19Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:56 #173631 row b173631-d9131f324701.3: batch verdict of 2026-12-01T20:57:48Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:57 #173600 run 46736434900.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+02:53:57 #173633 row b173633-c172357dcabf.3: batch verdict of 2026-12-01T20:54:51Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:57 #173635 row b173635-63191107f6cc.3: batch verdict of 2026-12-01T20:54:50Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:57 #173636 row b173636-9b1fac249185.3: batch verdict of 2026-12-01T20:56:23Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:58 #173613 run 46736823050.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+02:53:59 #173641 row b173641-f476b4626090.3: batch verdict of 2026-12-01T20:54:32Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:59 #173643 row b173643-e2e41c06c49c.3: batch verdict of 2026-12-01T20:54:37Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:53:59 #173617 run 46737206975.1: 2s  Tphases=pr=0 prfallback=0 end=2exit 0 
+02:54:00 #173646 row b173646-b3e659c65dbc.3: batch verdict of 2026-12-01T21:08:30Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:00 #173647 row b173647-fbbcae54ff91.3: batch verdict of 2026-12-01T20:55:35Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:00 #173634 run 46737317089.1: 2s  Tphases=pr=0 prfallback=0 end=2exit 0 
+02:54:00 #173569 run 46736618192.1: 135s  Tphases=pr=0 prquery=1 refs=85 decide=85 lintprep=105 indexed=106 lint=114 orderstart=114 orderclear=114 premerge=114 end=135exit 0 already on main
+02:54:01 #173434 run 46733125995.1: 333s  Tphases=pr=0 prquery=0 refs=50 decide=50 lintprep=66 indexed=66 lint=69 orderstart=69 orderclear=69 premerge=69 end=333exit 0 already on main
+02:54:01 #173648 row b173648-1dc83f2af12e.3: batch verdict of 2026-12-01T20:54:25Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:01 #173649 row b173649-0a3047c51ea0.3: batch verdict of 2026-12-01T20:55:40Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:01 #173604 run 46740960793.1: 4s  Tphases=pr=1 prfallback=1 end=4exit 0 
+02:54:04 #173651 row b173651-6a6255c40de6.3: batch verdict of 2026-12-01T20:55:02Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:04 #173652 row b173652-110ae8c09333.3: batch verdict of 2026-12-01T20:55:14Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:04 #173355 run 46731550572.1: 473s  Tphases=pr=0 prquery=2 headref=15 refs=15 decide=15 lintprep=40 indexed=41 lint=50 orderstart=50 ordersame=213 premerge=213 end=472exit 0 already on main
+02:54:04 #173430 run 46733428619.1: 359s  Tphases=pr=0 prquery=0 refs=54 decide=54 lintprep=84 indexed=84 lint=85 orderstart=85 orderclear=85 premerge=85 end=358exit 0 already on main
+02:54:04 #173655 row b173655-c04406d060de.3: batch verdict of 2026-12-01T20:54:32Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:05 #173659 row b173659-949e912b7851.3: batch verdict of 2026-12-01T20:55:08Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:05 #173660 row b173660-9f238640dd5d.3: batch verdict of 2026-12-01T20:54:07Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:05 #173661 row b173661-2d0e5fa2c987.3: batch verdict of 2026-12-01T20:55:12Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:05 #173663 row b173663-23d3a6d87d15.3: batch verdict of 2026-12-01T20:54:42Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:07 #173664 row b173664-b8a670e8fcbc.3: batch verdict of 2026-12-01T20:55:34Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:07 #173665 row b173665-8eee548486c6.3: batch verdict of 2026-12-01T20:55:36Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:07 #173667 row b173667-d5d6f480037c.3: batch verdict of 2026-12-01T20:53:58Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:07 #173669 row b173669-2ce9e38c5d74.3: batch verdict of 2026-12-01T20:54:23Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:07 #173671 row b173671-c070cccc3194.3: batch verdict of 2026-12-01T20:54:41Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:08 #173674 row b173674-f074e22ab798.3: batch verdict of 2026-12-01T20:54:30Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:10 #173679 row b173679-7b66ef0da85b.3: batch verdict of 2026-12-01T20:54:13Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:10 #173680 row b173680-173dc15c7f23.3: batch verdict of 2026-12-01T20:54:35Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:10 #173668 run 46737664221.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+02:54:11 #173681 row b173681-94926663d150.3: batch verdict of 2026-12-01T20:54:42Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:11 #173682 row b173682-8ca52673afa9.3: batch verdict of 2026-12-01T20:56:12Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:12 #173684 row b173684-56c84facc912.3: batch verdict of 2026-12-01T23:10:56Z (run 46765412889) cannot be reloaded on this runner, left to the census for a new check
+02:54:13 #173685 row b173685-1fa29c2b0a65.3: batch verdict of 2026-12-01T20:54:15Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:13 #173615 run 46741453285.1: 13s  Tphases=pr=0 prfallback=1 end=13exit 0 
+02:54:14 #173686 row b173686-9845d71aeb11.3: batch verdict of 2026-12-02T00:36:52Z (run 46778283748) cannot be reloaded on this runner, left to the census for a new check
+02:54:14 #173687 row b173687-f20be781094b.3: batch verdict of 2026-12-01T20:53:15Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:20 #173656 run 46737732943.1: 15s  Tphases=pr=0 prfallback=1 end=15exit 0 
+02:54:20 #173424 run 46733493887.1: 377s  Tphases=pr=0 prquery=1 refs=73 decide=73 lintprep=134 indexed=135 lint=136 orderstart=136 orderclear=136 premerge=136 end=377exit 0 already on main
+02:54:25 #173692 run 46738509988.1: 2s  Tphases=pr=0 prfallback=0 end=2exit 0 
+02:54:27 #173693 row b173693-73719b63d03d.3: batch verdict of 2026-12-01T20:54:43Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:27 #173694 row b173694-f18e68b5c3d9.3: batch verdict of 2026-12-01T20:54:35Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:30 #173697 row b173697-f7374fffcddb.3: batch verdict of 2026-12-01T20:54:32Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:54:39 #173699 row b173699-18c6a2e3eef1.3: batch verdict of 2026-12-01T21:22:48Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:55:04 #173625 run 46737477666.1: 67s  Tphases=pr=0 prquery=1 refs=28 decide=28 lintprep=43 indexed=44 lint=48 orderstart=48 orderunknown=52 premerge=52 end=67exit 0 already on main
+02:55:04 #173637 run 46737298215.1: 66s  Tphases=pr=0 prquery=0 refs=15 decide=15 lintprep=33 indexed=33 lint=44 orderstart=44 orderunknown=51 premerge=51 end=66exit 0 already on main
+02:55:05 #173676 run 46738111456.1: 55s  Tphases=pr=0 prquery=0 refs=20 decide=21 lintprep=27 indexed=28 lint=39 orderstart=39 orderclear=39 premerge=39 end=54exit 0 already on main
+02:55:08 #173645 run 46737512309.1: 67s  Tphases=pr=0 prquery=1 refs=27 decide=28 lintprep=40 indexed=41 lint=44 orderstart=45 orderunknown=48 premerge=48 end=67exit 0 already on main
+02:55:11 #173594 run 46736370725.1: 84s  Tphases=pr=0 prquery=1 refs=61 decide=62 lintprep=77 indexed=78 lint=80 orderstart=80 orderclear=80 premerge=80 end=84exit 0 already on main
+02:55:11 #173621 run 46738005068.1: 74s  Tphases=pr=0 prquery=1 headref=42 refs=42 decide=43 lintprep=48 indexed=49 lint=54 end=74exit 1  (comment refused, retried later)
+    unexpected end of JSON input
+    Tphases=pr=0 prquery=1 headref=42 refs=42 decide=43 lintprep=48 indexed=49 lint=54 end=74
+02:55:22 #173677 run 46737999444.1: 72s  Tphases=pr=0 prquery=0 refs=52 decide=53 lintprep=56 indexed=56 lint=60 orderstart=60 orderclear=60 premerge=60 end=71exit 0 already on main
+02:55:24 #173614 run 46736894608.1: 88s  Tphases=pr=0 prquery=1 refs=40 decide=41 lintprep=67 indexed=69 lint=77 orderstart=77 orderclear=77 premerge=77 end=88exit 0 already on main
+02:55:30 #173703 row b173703-8cfa0a5b5873.3: batch verdict of 2026-12-01T20:54:39Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:55:31 #173710 row b173710-6a48ec4b0c38.3: batch verdict of 2026-12-01T22:34:09Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+02:55:32 #173711 row b173711-811c086d2f6b.3: batch verdict of 2026-12-01T23:16:18Z (run 46765412889) cannot be reloaded on this runner, left to the census for a new check
+02:55:32 #173712 row b173712-6c17ac9efb13.3: batch verdict of 2026-12-01T20:54:03Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:55:33 #173706 run 46738768485.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+02:55:33 #173621 run 46738005068.1: 3s  Tphases=pr=0 prfallback=1 end=3exit 0 
+02:55:35 #173714 row b173714-66768885fd38.3: batch verdict of 2026-12-01T20:54:07Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:55:35 #173715 row b173715-9413bb07c50b.3: batch verdict of 2026-12-01T23:11:34Z (run 46765412889) cannot be reloaded on this runner, left to the census for a new check
+02:55:47 #173698 run 46738643238.1: 75s  Tphases=pr=0 prquery=1 refs=51 decide=51 lintprep=69 indexed=69 lint=69 orderstart=69 orderclear=69 premerge=69 end=74exit 0 already on main
+02:55:53 #173718 run 46739057128.1: 2s  Tphases=pr=0 prfallback=0 end=2exit 0 skip: stale
+02:55:56 queue: 52 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+02:55:54 #120866 run b120866-64062433239e-r1796435851.3: held (tools/merger_hold.txt), review slot left available
+02:55:56 #149375 run b149375-9e039d8d7f16.3: held: statement mo-462876 is flagged (content/open_review.json on main), no verdict yet
+02:55:58 #149388 run b149388-aa6ee565819c.3: held: statement mo-421717 is flagged (content/open_review.json on main), no verdict yet
+02:55:58 #173702 run 46739139785.1: 27s  Tphases=pr=0 prquery=0 refs=10 decide=11 lintprep=13 indexed=14 lint=16 orderstart=16 orderunknown=23 premerge=23 end=27exit 0 already on main
+02:55:59 #149437 run b149437-18027b6619f3.3: held: statement mo-462876 is flagged (content/open_review.json on main), no verdict yet
+02:56:30 #173707 run 46739108438.1: 59s  Tphases=pr=0 prquery=1 refs=29 decide=29 lintprep=32 indexed=32 lint=34 orderstart=34 orderclear=34 premerge=34 end=59exit 0 already on main
+02:56:31 #162410 run b162410-3c1d40995068.3: held: statement mo-283633 is flagged (content/open_review.json on main), no verdict yet
+02:56:32 #173719 row b173719-88191c977158.3: batch verdict of 2026-12-01T20:58:59Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:56:33 #173721 row b173721-8e7bcfc3aeb6.3: batch verdict of 2026-12-01T20:55:12Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:57:21 #173626 run 46738714503.1: 204s  Tphases=pr=0 prquery=1 headref=13 refs=13 decide=14 lintprep=64 indexed=66 lint=66 orderstart=66 orderclear=66 premerge=66 merged=202 end=203exit 0 merged by git
+02:57:21 #173683 run 46738128208.1: 189s  Tphases=pr=0 prquery=0 headref=33 refs=33 decide=33 lintprep=48 indexed=50 lint=50 orderstart=51 orderunknown=52 premerge=52 merged=187 end=189exit 0 merged by git
+02:57:21 #173705 run 46739221123.1: 110s  Tphases=pr=0 prquery=1 headref=7 refs=7 decide=7 lintprep=10 indexed=11 lint=11 orderstart=11 orderunknown=28 premerge=28 merged=108 end=110exit 0 merged by git
+02:57:21 #173688 run 46738458599.1: 186s  Tphases=pr=0 prquery=0 headref=25 refs=25 decide=26 lintprep=30 indexed=31 lint=31 orderstart=31 orderunknown=49 premerge=49 merged=184 end=186exit 0 merged by git
+02:57:21 #173675 run 46738453498.1: 191s  Tphases=pr=0 prquery=1 headref=36 refs=36 decide=37 lintprep=52 indexed=53 lint=53 orderstart=53 orderclear=53 premerge=53 merged=189 end=191exit 0 merged by git
+02:57:22 #173708 run 46738556545.1: 110s  Tphases=pr=0 prquery=1 headref=7 refs=7 decide=8 lintprep=11 indexed=11 lint=12 orderstart=12 orderunknown=29 premerge=29 merged=109 end=110exit 0 merged by git
+02:57:22 #173716 run 46739276238.1: 106s  Tphases=pr=0 prquery=1 headref=7 refs=7 decide=7 lintprep=10 indexed=10 lint=10 orderstart=10 orderunknown=24 premerge=24 merged=104 end=105exit 0 merged by git
+02:57:22 #173700 run 46740277299.1: 160s  Tphases=pr=0 prquery=1 headref=34 refs=34 decide=34 lintprep=52 indexed=52 lint=52 orderstart=52 orderclear=52 premerge=52 merged=157 end=159exit 0 merged by git
+02:57:22 #173666 run 46737847043.1: 194s  Tphases=pr=0 prquery=1 headref=41 refs=41 decide=42 lintprep=56 indexed=57 lint=58 orderstart=58 orderclear=58 premerge=58 merged=192 end=194exit 0 merged by git
+02:57:22 #173715 run 46766503592.1: 106s  Tphases=pr=0 prquery=1 headref=23 refs=23 decide=23 lintprep=41 indexed=41 lint=41 orderstart=41 orderclear=41 premerge=41 merged=104 end=106exit 0 merged by git
+02:57:22 #173658 run 46737646675.1: 197s  Tphases=pr=1 prquery=1 headref=34 refs=34 decide=35 lintprep=41 indexed=41 lint=42 orderstart=42 orderunknown=44 premerge=44 merged=195 end=197exit 0 merged by git
+02:57:22 #173654 run 46737708142.1: 197s  Tphases=pr=0 prquery=1 headref=27 refs=27 decide=27 lintprep=35 indexed=35 lint=35 orderstart=35 orderunknown=44 premerge=44 merged=195 end=197exit 0 merged by git
+02:57:22 #173701 run 46738790923.1: 111s  Tphases=pr=0 prquery=0 headref=23 refs=23 decide=23 lintprep=41 indexed=41 lint=41 orderstart=41 orderclear=41 premerge=41 merged=109 end=111exit 0 merged by git
+02:57:22 #173568 run 46736973310.1: 337s  Tphases=pr=0 prquery=1 headref=29 refs=29 decide=29 lintprep=32 indexed=33 lint=36 orderstart=36 orderclear=36 premerge=36 merged=334 end=337exit 0 merged by git
+02:57:22 #173644 run 46737537723.1: 201s  Tphases=pr=0 prquery=1 headref=26 refs=26 decide=26 lintprep=33 indexed=34 lint=34 orderstart=35 orderunknown=48 premerge=48 merged=198 end=201exit 0 merged by git
+02:57:22 #173639 run 46738214670.1: 204s  Tphases=pr=0 prquery=1 headref=11 refs=11 decide=12 lintprep=60 indexed=63 lint=67 orderstart=67 orderclear=67 premerge=67 merged=202 end=204exit 0 merged by git
+02:57:23 #173567 run 46735658077.1: 338s  Tphases=pr=0 prquery=1 headref=28 refs=28 decide=29 lintprep=95 indexed=96 lint=99 orderstart=99 orderclear=99 premerge=99 merged=334 end=338exit 0 merged by git
+02:57:23 #173678 run 46738159228.1: 192s  Tphases=pr=0 prquery=0 headref=51 refs=51 decide=52 lintprep=55 indexed=56 lint=58 orderstart=58 orderclear=59 premerge=59 merged=189 end=192exit 0 merged by git
+02:57:23 #173587 run 46736915820.1: 302s  Tphases=pr=0 prquery=0 refs=35 decide=36 lintprep=67 indexed=67 lint=70 orderstart=70 orderclear=70 premerge=70 merged=299 end=302exit 0 merged by git
+02:57:23 #173616 run 46737907915.1: 206s  Tphases=pr=0 prquery=0 headref=23 refs=23 decide=24 lintprep=27 indexed=28 lint=29 orderstart=29 orderunknown=52 premerge=52 merged=203 end=206exit 0 merged by git
+02:57:23 #173689 run 46738698445.1: 187s  Tphases=pr=0 prquery=0 headref=18 refs=18 decide=19 lintprep=24 indexed=27 lint=40 orderstart=40 orderunknown=48 premerge=48 merged=183 end=187exit 0 merged by git
+02:57:24 #173632 run 46737166530.1: 205s  Tphases=pr=0 prquery=0 refs=43 decide=44 lintprep=66 indexed=66 lint=66 orderstart=66 orderclear=67 premerge=67 merged=202 end=205exit 0 merged by git
+02:57:24 #173650 run 46737271126.1: 198s  Tphases=pr=0 prquery=0 headref=32 refs=32 decide=33 lintprep=53 indexed=55 lint=59 orderstart=59 orderclear=59 premerge=59 merged=194 end=198exit 0 merged by git
+02:57:24 #173640 run 46737681348.1: 203s  Tphases=pr=0 prquery=1 headref=10 refs=10 decide=10 lintprep=20 indexed=21 lint=24 orderstart=24 orderunknown=49 premerge=49 merged=200 end=203exit 0 merged by git
+02:57:24 #173704 run 46738761181.1: 112s  Tphases=pr=0 prquery=1 headref=28 refs=28 decide=28 lintprep=30 indexed=31 lint=33 orderstart=33 orderclear=33 premerge=33 merged=108 end=112exit 0 merged by git
+02:57:24 #173638 run 46737985289.1: 205s  Tphases=pr=0 prquery=1 headref=12 refs=12 decide=13 lintprep=23 indexed=23 lint=32 orderstart=32 orderunknown=51 premerge=51 merged=202 end=205exit 0 merged by git
+02:57:24 #173561 run 46735658189.1: 337s  Tphases=pr=0 prquery=0 headref=30 refs=30 decide=30 lintprep=68 indexed=68 lint=71 orderstart=71 orderunknown=83 premerge=83 merged=333 end=337exit 0 merged by git
+02:57:24 #173673 run 46738088556.1: 195s  Tphases=pr=0 prquery=1 headref=14 refs=14 decide=15 lintprep=53 indexed=55 lint=61 orderstart=61 orderclear=61 premerge=61 merged=191 end=194exit 0 merged by git
+02:57:24 #173570 run 46736517800.1: 339s  Tphases=pr=0 prquery=1 refs=85 decide=85 lintprep=105 indexed=105 lint=109 orderstart=109 orderclear=109 premerge=109 merged=334 end=339exit 0 merged by git
+02:57:25 #173642 run 46738234427.1: 203s  Tphases=pr=0 prquery=1 refs=36 decide=37 lintprep=60 indexed=61 lint=65 orderstart=65 orderclear=66 premerge=66 merged=199 end=203exit 0 merged by git
+02:57:25 #173630 run 46737117602.1: 208s  Tphases=pr=0 prquery=1 headref=33 refs=33 decide=34 lintprep=40 indexed=42 lint=42 orderstart=42 orderunknown=52 premerge=52 merged=203 end=208exit 0 merged by git
+02:57:26 #173709 run 46738832847.1: 114s  Tphases=pr=0 prquery=1 headref=8 refs=8 decide=8 lintprep=11 indexed=11 lint=15 orderstart=15 orderunknown=29 premerge=29 merged=109 end=114exit 0 merged by git
+02:57:26 #173590 run 46736253811.1: 303s  Tphases=pr=0 prquery=0 refs=49 decide=49 lintprep=75 indexed=75 lint=75 orderstart=75 orderclear=75 premerge=75 merged=301 end=303exit 0 merged by git
+02:57:26 #173690 run 46738417628.1: 189s  Tphases=pr=0 prquery=0 refs=62 decide=62 lintprep=66 indexed=67 lint=69 orderstart=69 orderclear=69 premerge=69 merged=184 end=189exit 0 merged by git
+02:57:26 #173695 run 46739055740.1: 176s  Tphases=pr=0 prquery=1 refs=45 decide=45 lintprep=65 indexed=66 lint=70 orderstart=71 orderclear=71 premerge=71 merged=171 end=176exit 0 merged by git
+02:57:26 #173725 row b173725-76163d6733fe.3: batch verdict of 2026-12-01T23:49:52Z (run 46765412889) cannot be reloaded on this runner, left to the census for a new check
+02:57:26 #173713 run 46738996786.1: 111s  Tphases=pr=0 prquery=1 headref=9 refs=9 decide=9 lintprep=12 indexed=13 lint=17 orderstart=17 orderunknown=26 premerge=26 merged=106 end=111exit 0 merged by git
+02:57:26 #173726 row b173726-63ac0ff43b00.3: batch verdict of 2026-12-01T22:02:40Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+02:57:26 #173696 run 46739430956.1: 177s  Tphases=pr=0 prquery=1 headref=14 refs=14 decide=15 lintprep=29 indexed=31 lint=32 orderstart=32 orderunknown=49 premerge=49 merged=175 end=177exit 0 merged by git
+02:57:26 #173727 row b173727-b0e76c84016a.3: batch verdict of 2026-12-01T20:54:26Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:57:26 #173728 row b173728-f657c66ed510.3: batch verdict of 2026-12-02T00:33:34Z (run 46778283748) cannot be reloaded on this runner, left to the census for a new check
+02:57:27 #173574 run 46736393975.1: 332s  Tphases=pr=0 prquery=0 headref=65 refs=65 decide=65 lintprep=92 indexed=93 lint=95 orderstart=95 orderclear=96 premerge=96 merged=326 end=332exit 0 merged by git
+02:57:27 #173730 row b173730-62d72d597027.3: batch verdict of 2026-12-01T20:55:11Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:57:27 #173605 run 46737753587.1: 211s  Tphases=pr=0 prquery=1 headref=11 refs=11 decide=11 lintprep=29 indexed=30 lint=30 orderstart=30 orderunknown=54 premerge=54 merged=205 end=211exit 0 merged by git
+02:57:28 #173732 row b173732-4b64a6d8adfc.3: batch verdict of 2026-12-01T23:13:16Z (run 46765412889) cannot be reloaded on this runner, left to the census for a new check
+02:57:29 #173739 row b173739-a3651f4dcbd3.3: batch verdict of 2026-12-01T22:35:15Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+02:57:30 #173565 run 46735718923.1: 344s  Tphases=pr=0 prquery=1 headref=7 refs=7 decide=7 lintprep=23 indexed=23 lint=26 orderstart=26 orderunknown=31 premerge=31 merged=339 end=344exit 0 merged by git
+02:57:30 #173742 row b173742-5a0638040743.3: batch verdict of 2026-12-01T20:54:10Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:57:30 #173691 run 46738501930.1: 189s  Tphases=pr=0 prquery=1 headref=22 refs=22 decide=23 lintprep=34 indexed=37 lint=41 orderstart=42 orderunknown=57 premerge=57 merged=183 end=189exit 0 merged by git
+02:57:32 #173748 row b173748-1424399201d4.3: batch verdict of 2026-12-01T20:54:22Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:57:33 #173751 row b173751-fe92287f36c0.3: batch verdict of 2026-12-01T20:56:15Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:57:33 #173753 row b173753-dd85ad76637b.3: batch verdict of 2026-12-01T20:55:07Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:57:34 #173755 row b173755-df33e6f27e37.3: batch verdict of 2026-12-01T20:54:50Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:57:34 #173564 run 46737175583.1: 348s  Tphases=pr=0 prquery=1 refs=31 decide=31 lintprep=69 indexed=69 lint=74 orderstart=74 orderclear=74 premerge=74 end=348exit 0 already on main
+02:57:34 #173528 run 46734432203.1: 394s group commit: 41 merges fetch=18.635982733s build=1.734517153s push=37.143961339s builder=group slot=8 requests=46 Tphases=pr=1 prquery=1 refs=55 decide=55 lintprep=87 indexed=87 lint=88 orderstart=88 orderclear=88 premerge=88 end=394exit 0 already on main
+02:57:34 #173563 run 46735722408.1: 348s  Tphases=pr=0 prquery=0 refs=30 decide=30 lintprep=74 indexed=74 lint=75 orderstart=75 orderclear=75 premerge=75 end=348exit 0 already on main
+02:57:34 #173756 row b173756-9d2e1901dd4b.3: batch verdict of 2026-12-01T23:50:01Z (run 46765412889) cannot be reloaded on this runner, left to the census for a new check
+02:57:34 #173368 run 46731916001.1: 682s  Tphases=pr=0 prquery=1 refs=39 decide=40 lintprep=45 indexed=47 lint=56 orderstart=56 ordersame=474 premerge=474 end=681exit 0 already on main
+02:57:34 #173507 run 46734251423.1: 441s  Tphases=pr=0 prquery=0 headref=24 refs=24 decide=25 lintprep=30 indexed=31 lint=33 orderstart=33 ordersame=220 premerge=221 end=441exit 0 already on main
+02:57:34 #173757 row b173757-4b5097d22175.3: batch verdict of 2026-12-01T20:54:40Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:57:34 #173736 run 46739251819.1: 4s  Tphases=pr=0 prfallback=1 end=4exit 0 
+02:57:34 #173761 row b173761-cb93e22e255a.3: batch verdict of 2026-12-01T20:55:31Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:57:35 #173763 row b173763-5e505f370dd5.3: batch verdict of 2026-12-01T20:54:06Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:57:35 #173771 row b173771-b5cde1d3a3f9.3: batch verdict of 2026-12-01T20:55:10Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+02:57:38 #173765 run 46739997034.1: 1s  Tphases=pr=0 prfallback=1 end=1exit 0 
